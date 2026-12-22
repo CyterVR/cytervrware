@@ -1,22 +1,16 @@
-```html
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>CyterWare</title>
 
     <style>
-        * {
-            box-sizing: border-box;
-        }
-
         body {
             background: #111;
             color: white;
             font-family: Arial, sans-serif;
-            margin: 0;
             padding: 45px;
         }
 
@@ -25,8 +19,6 @@
             border: 3px solid #7040ff;
             border-radius: 22px;
             padding: 45px;
-            text-align: left;
-            margin-bottom: 40px;
         }
 
         .header h1 {
@@ -34,55 +26,52 @@
             margin: 0;
         }
 
-        .header p {
-            font-size: 25px;
-            color: #aaa;
-            margin-bottom: 0;
-        }
-
-        .section {
+        .section, .roms-section {
             background: #202020;
             border: 3px solid #444;
             border-radius: 22px;
             padding: 40px;
-            text-align: left;
+            margin-top: 40px;
         }
 
-        .section h2 {
+        .section h2, .roms-section h2 {
             font-size: 48px;
             margin-top: 0;
         }
 
-        .game {
+        .game, .dropdown {
             background: #292929;
             border-radius: 18px;
             padding: 30px;
-            width: 100%;
             max-width: 600px;
         }
 
-        .game h3 {
-            font-size: 35px;
-            margin-top: 0;
-        }
-
         .download-btn {
-            display: block;
-            width: fit-content;
             background: #7040ff;
             color: white;
+            display: block;
+            width: fit-content;
             padding: 25px 40px;
-            border-radius: 14px;
+            border-radius: 12px;
             text-decoration: none;
             font-size: 25px;
             font-weight: bold;
-            transition: 0.2s;
             margin-bottom: 18px;
         }
 
         .download-btn:hover {
             background: #925fff;
-            transform: scale(1.05);
+        }
+
+        .dropdown summary {
+            font-size: 30px;
+            font-weight: bold;
+            cursor: pointer;
+            padding: 10px;
+        }
+
+        .dropdown-content {
+            padding-top: 25px;
         }
 
         @media (max-width: 600px) {
@@ -94,13 +83,17 @@
                 font-size: 42px;
             }
 
-            .section h2 {
+            .section h2, .roms-section h2 {
                 font-size: 35px;
             }
 
             .download-btn {
                 font-size: 19px;
                 padding: 20px;
+            }
+
+            .dropdown summary {
+                font-size: 23px;
             }
         }
     </style>
@@ -114,25 +107,39 @@
     </div>
 
     <div class="section">
-
         <h2>Emulators</h2>
 
         <div class="game">
-            <h3>Nintendo DS</h3>
+            <h2>Nintendo DS</h2>
 
-            <a href="https://dw.uptodown.net/dwn/5OIZp_pnfFp2PzvFxI76cNeXojhfl5hHPK0K71bDg091NFDcZGWjbFffXdhSG76A0SEJ8mVazxVzfjfCuc3lBv_ocxwbO-zRVhuQhAeaTdtC_IkYfglYG5Tq0M1zKVua/VhvPwOLLjZyhDuW44WjIrRl3XrU7vRZ2SunUPXD2AmmGvK5RWRoErerm4zxyltTFPVZjU1eGxQRYLWThuL6uKFQinF5mcYkNG1qEh_ZNVg8O7aR7w2bVctFHRKBexHIu/r4Gm3A5I0Hg7PUjL_-7mJoInyI3Ja6dCqIE6Gd7bcx3cbKX7bfUfWu8prs6hFKlomiVVm0PHj1twqpufC1t6VEB7h6CC9MoJ6JDOiuuMLgxGHd2aJv7nFujl2MtsO_8s/9q0sLD1sZAORiimgszGTV5cWEZ16sn3ckvmaZ5xPslc=/uptodown-com.dsemu.drastic.apk"
-               class="download-btn">
-                ↓ DOWNLOAD FOR ANDROID
+            <a class="download-btn"
+               href="YOUR_DRastic_ANDROID_LINK">
+                ↓ ANDROID DOWNLOAD
             </a>
 
-            <a href="https://melonds.kuribo64.net/downloads/melonDS-1.1-windows-x86_64.zip"
-               class="download-btn">
-                ↓ DOWNLOAD FOR WINDOWS
+            <a class="download-btn"
+               href="https://melonds.kuribo64.net/downloads/melonDS-1.1-windows-x86_64.zip">
+                ↓ WINDOWS DOWNLOAD
             </a>
         </div>
+    </div>
 
+    <div class="roms-section">
+        <h2>ROMS</h2>
+
+        <div class="dropdown">
+            <details>
+                <summary>NDS ROMS</summary>
+
+                <div class="dropdown-content">
+                    <a class="download-btn"
+                       href="https://dn721800.ca.archive.org/0/items/nds-collection/Mario%20Kart%20DS.zip">
+                        ↓ MARIO KART DS DOWNLOAD
+                    </a>
+                </div>
+            </details>
+        </div>
     </div>
 
 </body>
 </html>
-```
