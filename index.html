@@ -1,24 +1,79 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>CyterWare</title>
+
     <style>
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             background: #111;
             color: white;
-            font-family: Arial;
-            text-align: center;
-            padding-top: 100px;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 45px;
+        }
+
+        .header {
+            background: #202020;
+            border: 3px solid #7040ff;
+            border-radius: 22px;
+            padding: 45px;
+            text-align: left;
+            margin-bottom: 40px;
+        }
+
+        .header h1 {
+            font-size: 65px;
+            margin: 0;
+        }
+
+        .header p {
+            font-size: 25px;
+            color: #aaa;
+            margin-bottom: 0;
+        }
+
+        .section {
+            background: #202020;
+            border: 3px solid #444;
+            border-radius: 22px;
+            padding: 40px;
+            text-align: left;
+        }
+
+        .section h2 {
+            font-size: 48px;
+            margin-top: 0;
+        }
+
+        .game {
+            background: #292929;
+            border-radius: 18px;
+            padding: 30px;
+            width: 100%;
+            max-width: 600px;
+        }
+
+        .game h3 {
+            font-size: 35px;
+            margin-top: 0;
         }
 
         .download-btn {
             display: inline-block;
             background: #7040ff;
             color: white;
-            padding: 14px 28px;
-            border-radius: 10px;
+            padding: 25px 40px;
+            border-radius: 14px;
             text-decoration: none;
+            font-size: 25px;
             font-weight: bold;
             transition: 0.2s;
         }
@@ -27,17 +82,49 @@
             background: #925fff;
             transform: scale(1.05);
         }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 15px;
+            }
+
+            .header h1 {
+                font-size: 42px;
+            }
+
+            .section h2 {
+                font-size: 35px;
+            }
+
+            .download-btn {
+                font-size: 19px;
+                padding: 20px;
+            }
+        }
     </style>
 </head>
+
 <body>
 
-    <h1>CyterWare</h1>
-    <h2>Emulators</h2>
+    <div class="header">
+        <h1>CyterWare</h1>
+        <p>Your personal gaming library.</p>
+    </div>
 
-    <a href="https://melonds.kuribo64.net/downloads/melonDS-1.1-windows-x86_64.zip"
-       class="download-btn">
-        DOWNLOAD MELONDS
-    </a>
+    <div class="section">
+
+        <h2>Emulators</h2>
+
+        <div class="game">
+            <h3>melonDS</h3>
+
+            <a href="https://melonds.kuribo64.net/downloads/melonDS-1.1-windows-x86_64.zip"
+               class="download-btn">
+                ↓ DOWNLOAD MELONDS
+            </a>
+        </div>
+
+    </div>
 
 </body>
 </html>
